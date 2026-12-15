@@ -1,0 +1,28 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.env
+.areex-store.json
+.areex-orders.json
+
+# private customer data (never commit)
+.areex-users.json
+.areex-orders.json
+.areex-store.json
+package-lock.json
+
+.env.backup-*
+.areex-audit.log
+.areex-store.backups/
+
+# private backups and data (never upload)
+.areex-*
+*.bak
+*.backup
+*.backup-*

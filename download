@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.env
+.areex-store.json
+.areex-orders.json
+.areex-users.json
+
+# private server data
+.areex-audit.log
+.areex-store.backups/
+.env.backup-*
